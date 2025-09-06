@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pause & Calm — Yoga Restaurativo</title>
+  <meta name="description" content="Clases online de Yoga Restaurativo. Reserva gratis y fácil en segundos." />
+  <meta name="theme-color" content="#E6CECC" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base: '#E6CECC',
+            ink: '#3A2F2C',
+            accent: '#C27C6A',
+            line: '#A7867D',
+            box: '#F8EDEC'
+          },
+          fontFamily: {
+            serif: ['Georgia','Times New Roman','serif'],
+            sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','Arial','sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{ --bg:#E6CECC; --ink:#3A2F2C; --accent:#C27C6A; --line:#A7867D; --box:#F8EDEC; }
+    .btn{ background:var(--accent); display:inline-flex; align-items:center; justify-content:center; border-radius:1rem; padding:.75rem 1.5rem; color:#fff; font-weight:600; box-shadow:0 8px 20px -8px rgba(0,0,0,.2); }
+    .btn:focus{ outline:2px solid rgba(194,124,106,.4); outline-offset:2px; }
+    .btn:hover{ opacity:.95; }
+    .card{ border:1px solid var(--line); background:rgba(255,255,255,.8); border-radius:1rem; padding:1.5rem; backdrop-filter:saturate(160%) blur(2px); }
+  </style>
+</head>
+<body class="bg-[var(--bg)] text-[var(--ink)] antialiased selection:bg-line/30">
+  <main class="min-h-screen max-w-3xl mx-auto px-5 py-10 space-y-10">
+    <header class="text-center space-y-4">
+      <img src="assets/logo.png" alt="Pause & Calm Studio" class="mx-auto h-24 w-auto" />
+      <h1 class="text-4xl sm:text-5xl" style="font-family: Georgia, 'Times New Roman', serif; font-weight:700;">Yoga Restaurativo</h1>
+      <p class="text-lg opacity-80">Una práctica suave para liberar tensiones y recuperar tu energía.</p>
+    </header>
+
+    <section class="text-center">
+      <a class="btn text-base" href="https://calendly.com/pauseandcalm/meditacion" target="_blank" rel="noopener">👉🏻 Reserva tu clase online — 60 MIN · 12 €</a>
+      <p class="mt-3 text-sm opacity-70">Sin registros complicados. Elige hora y listo.</p>
+    </section>
+
+    <section class="grid gap-4 md:grid-cols-3">
+      <div class="card">
+        <h3 class="font-semibold mb-2">🧘 Cuerpo</h3>
+        <ul class="space-y-1 text-sm opacity-80">
+          <li>• Libera tensiones y mejora la postura</li>
+          <li>• Movilidad más ligera y fluida</li>
+          <li>• Activa tu energía vital</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="font-semibold mb-2">🌙 Mente</h3>
+        <ul class="space-y-1 text-sm opacity-80">
+          <li>• Reduce el estrés y la ansiedad</li>
+          <li>• Mejora el descanso</li>
+          <li>• Calma para tu día</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="font-semibold mb-2">✨ Bienestar</h3>
+        <ul class="space-y-1 text-sm opacity-80">
+          <li>• Recupera energía y vitalidad</li>
+          <li>• Conecta con tu respiración</li>
+          <li>• Pausa consciente</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-4">
+      <div class="card">
+        <h4 class="font-semibold mb-2">¿Cómo funciona?</h4>
+        <ol class="list-decimal ml-5 text-sm opacity-80 space-y-1">
+          <li>Haz clic en <span class="font-semibold">Reservar</span>.</li>
+          <li>Elige día y hora en Calendly.</li>
+          <li>Recibe el enlace de la clase online.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4 class="font-semibold mb-2">Contacto</h4>
+        <p class="text-sm opacity-80">📧 <a class="underline hover:opacity-80" href="mailto:pauseandcalm@gmail.com">pauseandcalm@gmail.com</a></p>
+        <p class="text-sm opacity-80">IG: @pauseandcalm</p>
+      </div>
+    </section>
+
+    <section class="text-center">
+      <a class="btn" href="https://calendly.com/pauseandcalm/meditacion" target="_blank" rel="noopener">👉🏻 Reserva ahora</a>
+      <p class="mt-2 text-xs opacity-60">Cancelación flexible · Para todos los niveles</p>
+    </section>
+
+    <footer class="pt-4 text-center text-xs opacity-60">© <span id="year"></span> Pause & Calm Studio</footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
